@@ -192,3 +192,15 @@ address {
   font-style: normal;
   margin: 0 0 1em;
 }
+
+footer.site .links {
+  margin: 0;
+}
+
+footer.site address {
+  margin: 8px 0 0;
+}
+
+footer.site address + .links {
+  margin-top: 14px;
+}
