@@ -187,3 +187,8 @@ footer.site a {
     order: -1;
   }
 }
+
+address {
+  font-style: normal;
+  margin: 0 0 1em;
+}
